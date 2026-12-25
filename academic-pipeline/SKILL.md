@@ -66,7 +66,7 @@ I want to write a research paper on the impact of AI on higher education quality
 
 **Mid-entry (existing paper):**
 ```
-I already have a paper, help me review it
+Start the academic pipeline with my existing draft for review, revision, and submission preparation.
 ```
 --> academic-pipeline detects mid-entry, starting from Stage 2.5 (INTEGRITY)
 
@@ -272,8 +272,7 @@ pipeline_orchestrator_agent analyzes the user's input:
 1. What materials does the user have?
    - No materials           --> Stage 1 (RESEARCH)
    - Has research data      --> Stage 2 (WRITE)
-   - Has paper draft        --> Stage 2.5 (INTEGRITY)
-   - Has verified paper     --> Stage 3 (REVIEW)
+   - Has paper draft for review, with or without a prior integrity report --> Stage 2.5 (INTEGRITY)
    - Has review comments    --> Stage 4 (REVISE)
    - Has revised draft      --> Stage 3' (RE-REVIEW)
    - Has final draft for formatting --> Stage 5 (FINALIZE)
